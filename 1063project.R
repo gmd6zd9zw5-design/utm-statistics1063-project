@@ -74,19 +74,19 @@ analyze_categorical <- function(dataset, column_name, plot_title, type = "bar") 
 
 # --- Generate Plots ---
 
-# Figure 3.1: Gender (Pie Chart)
+# Figure 1: Gender (Pie Chart)
 p1 <- analyze_categorical(data, "Gender", "Figure 1: Distribution of Gender", type = "pie")
 print(p1)
 
-# Figure 3.2: Student Status (Pie Chart)
+# Figure 2: Student Status (Pie Chart)
 p2 <- analyze_categorical(data, "Student_Status", "Figure 2: Student Status", type = "pie")
 print(p2)
 
-# Figure 3.3: Physical Activity (Bar Chart)
+# Figure 3: Physical Activity (Bar Chart)
 p3 <- analyze_categorical(data, "Activity_Level", "Figure 3: Physical Activity Levels", type = "bar")
 print(p3)
 
-# Figure 3.4: Diet Type (Bar Chart)
+# Figure 4: Diet Type (Bar Chart)
 p4 <- analyze_categorical(data, "Diet_Type", "Figure 4: Dietary Habits", type = "bar")
 print(p4)
 
